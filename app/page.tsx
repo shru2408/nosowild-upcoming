@@ -400,7 +400,7 @@ export default function Home() {
 
   // Replace with your actual WhatsApp number.
   // Include country code, without +, spaces or dashes.
-  const whatsappNumber = "91XXXXXXXXXX";
+  const whatsappNumber = "7014361697";
 
   const whatsappMessage =
     "Hi Nosowild! I have a enquiry regarding upcoming trips. Please share more details.";
@@ -504,12 +504,12 @@ export default function Home() {
           <div className="footer-left">
             <h3>Have a travel enquiry?</h3>
 
-            <a href="mailto:XXXXXXXXX@gmail.com">
-              XXXXXXXXX@gmail.com
+            <a href="mailto:nosowild@gmail.com">
+              nosowild@gmail.com
             </a>
 
-            <a href="tel:+91XXXXXXXXXX">
-              +91 XXXXXXXXXX
+            <a href="tel:+917014361697">
+              +91 7014361697
             </a>
           </div>
 
